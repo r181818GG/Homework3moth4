@@ -1,0 +1,94 @@
+@import '../../app/styles/variables.scss';
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+
+  h2 {
+    color: $green;
+  }
+
+  nav {
+    display: flex;
+    gap: 35px;
+
+    a {
+      color: $text;
+      text-decoration: none;
+
+      &:hover {
+        color: $green;
+      }
+    }
+  }
+
+  .icons {
+    display: flex;
+    gap: 20px;
+    font-size: 25px;
+  }
+}
+
+.banner {
+  display: flex;
+  background: $green;
+  color: white;
+  min-height: 450px;
+
+  .image {
+    width: 50%;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .info {
+    width: 50%;
+    padding: 70px 50px;
+
+    h1 {
+      font-size: 45px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 15px 30px;
+      border: none;
+      background: white;
+      color: $green;
+      cursor: pointer;
+
+      &:hover {
+        background: #e5e5e5;
+      }
+    }
+  }
+}
+
+.trusted {
+  text-align: center;
+  padding: 50px 20px;
+
+  h3 {
+    margin-bottom: 30px;
+  }
+
+  div {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    font-size: 22px;
+    font-weight: bold;
+  }
+}
